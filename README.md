@@ -35,13 +35,12 @@ Visit `http://127.0.0.1:8000/`. The regular pages use relative links and work at
 ## Add a game
 
 1. Create `games/<slug>/index.html` from the Gale Harbour page. Update its title, description, canonical URL and Open Graph metadata. Keep the shared header, footer, stylesheet and script. Adjust relative links if the new page is at a different depth.
-2. Add game-specific media to `assets/games/<slug>/`. For each real screenshot, replace the placeholder `div.shot` with an image using its original width and height, descriptive alternative text and `loading="lazy"`.
+2. Add game-specific media to `assets/games/<slug>/`. Add each screenshot to the gallery with its original width and height, descriptive alternative text and `loading="lazy"`.
 3. Add a `game-card` article to the catalogue’s existing `game-grid`. The grid automatically switches from the one-title layout to multiple columns when width allows. Add a card to the homepage if the title is featured.
 4. Add the new public URL to `sitemap.xml` and link to confirmed support, privacy and store destinations as applicable.
 
 ## Before publication
 
-- Replace the labelled screenshot placeholders with approved Gale Harbour gameplay captures. The studio and game logo SVGs are copies of the originals from the adjacent game's `web/` directory. The chart behind Gale Harbour’s logo is a decorative illustration.
 - Test the support and privacy contact address `imaginett.support@gmail.com`, including inbound mail and replies.
 - Check the privacy draft against the production app, platform backup behaviour, support handling, and all SDKs included at release. Confirm the developer’s legal details, collection and use, retention and deletion, children’s privacy, third-party services, update process and effective date. Publish the approved text, remove its `noindex` tag and add the privacy URL to `sitemap.xml`. The draft route is currently accessible directly.
 - Keep the Google Play status as coming soon until a genuine listing URL is available. Update release copy and add the store link when the listing is ready.
