@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#80c9ad" stroke-opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#122d39" d="M0 0h960v540H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v540H0z"/>
+  <g fill="none" stroke="#80c9ad" stroke-opacity=".27" stroke-width="1.4">
+    <path d="M-20 270C158 286 143 155 238 125S377 81 370-20M-20 237C131 252 116 135 223 99S340 59 338-20M-20 204C102 219 91 114 206 75S303 41 304-20M-20 172C71 183 66 91 191 49S271 19 271-20M-20 138C42 155 41 66 178 22S223 4 235-20"/>
+    <path d="M979 222C844 214 799 239 762 319S654 411 554 413 433 474 442 559M979 253C867 246 819 267 788 331S671 443 570 444 463 492 473 559M979 282C878 277 850 290 815 345S702 473 586 474 496 516 506 559M979 310C898 308 884 315 846 362S729 505 603 505 536 533 537 559M979 342C916 341 909 343 870 381S759 535 624 536"/>
+    <circle cx="789" cy="109" r="39"/><circle cx="789" cy="109" r="26"/>
+    <path d="M739 109h100m-50-50v100"/>
+  </g>
+  <path d="M134 412h78l114-104h235l114-144h71" fill="none" stroke="#80c9ad" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 9"/>
+  <g fill="#122d39" stroke="#80c9ad" stroke-opacity=".75" stroke-width="2">
+    <circle cx="134" cy="412" r="7"/><circle cx="746" cy="164" r="7"/>
+  </g>
+</svg>
