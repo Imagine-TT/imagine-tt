@@ -1,6 +1,6 @@
 # Imagine TT
 
-A static website for the independent mobile game studio Imagine TT. The production domain is `https://imaginett.dev`. The site uses plain HTML, CSS and JavaScript and serves its assets locally.
+A static website for the independent mobile game studio Imagine TT. The production URL is `https://marioman1980.github.io/imagine-tt/`. The site uses plain HTML, CSS and JavaScript and serves its assets locally.
 
 ## Project structure
 
@@ -14,7 +14,7 @@ A static website for the independent mobile game studio Imagine TT. The producti
 | `404.html` | GitHub Pages error document |
 | `assets/css/site.css` and `assets/js/site.js` | Shared styles, mobile navigation and footer year |
 | `assets/brand/` and `assets/games/` | Studio and game artwork, social previews and icons |
-| `CNAME`, `.nojekyll`, `robots.txt` and `sitemap.xml` | Hosting and crawler configuration |
+| `.nojekyll`, `robots.txt` and `sitemap.xml` | Hosting and crawler configuration |
 
 ## Run locally
 
@@ -24,18 +24,17 @@ From the project root, run:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit `http://127.0.0.1:8000/` and open `/404.html` directly to preview the error design. GitHub Pages automatically serves that file for unknown URLs. The Python server uses its own default error page. Root-relative links assume the site is served at the root of a domain.
+Visit `http://127.0.0.1:8000/`. The regular pages use relative links and work at both the local root and the GitHub Pages project path. GitHub Pages serves the custom 404 for unknown URLs. Its links and assets use the fixed `/imagine-tt/` prefix so they resolve at any URL depth.
 
 ## Enable GitHub Pages
 
-1. Once the publication checklist is complete, add these files to the root of your chosen GitHub repository branch. In **Settings → Pages**, select **Deploy from a branch** and choose that branch and **/ (root)**. [Configuring the publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-2. Verify domain ownership in your GitHub account or organisation’s Pages settings using the TXT record GitHub provides. Set **Custom domain** in the repository to `imaginett.dev`. Keep `CNAME` in the publishing branch. [Verifying your custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
-3. Point the apex domain to GitHub Pages with the four GitHub Pages A records from the documentation. You may also set up the recommended `www` alias using a CNAME record pointing to your GitHub account or organisation’s default `github.io` hostname. [Managing custom domains and DNS](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
-4. After DNS resolves and GitHub provisions the certificate, enable **Enforce HTTPS**. Check the production routes directly and request an unknown nested URL to verify the custom page and HTTP 404 status. [Securing GitHub Pages with HTTPS](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https)
+1. Add these files to the root of the publishing branch in the `marioman1980/imagine-tt` repository. In **Settings → Pages**, select **Deploy from a branch**, then the branch and **/ (root)**. [Configuring the publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. Leave **Custom domain** blank for the default GitHub Pages URL. If a custom domain was previously configured in the repository settings, remove it there.
+3. Once GitHub completes the deployment, open `https://marioman1980.github.io/imagine-tt/` and check the page routes. Request an unknown nested URL under `/imagine-tt/` to verify the custom error page and HTTP 404 status. Submit `https://marioman1980.github.io/imagine-tt/sitemap.xml` directly to search engines if needed, since crawler discovery of `robots.txt` starts at the host root.
 
 ## Add a game
 
-1. Create `games/<slug>/index.html` from the Gale Harbour page. Update its title, description, canonical URL and Open Graph metadata. Keep the shared header, footer, stylesheet and script.
+1. Create `games/<slug>/index.html` from the Gale Harbour page. Update its title, description, canonical URL and Open Graph metadata. Keep the shared header, footer, stylesheet and script. Adjust relative links if the new page is at a different depth.
 2. Add game-specific media to `assets/games/<slug>/`. For each real screenshot, replace the placeholder `div.shot` with an image using its original width and height, descriptive alternative text and `loading="lazy"`.
 3. Add a `game-card` article to the catalogue’s existing `game-grid`. The grid automatically switches from the one-title layout to multiple columns when width allows. Add a card to the homepage if the title is featured.
 4. Add the new public URL to `sitemap.xml` and link to confirmed support, privacy and store destinations as applicable.
@@ -43,6 +42,6 @@ Visit `http://127.0.0.1:8000/` and open `/404.html` directly to preview the erro
 ## Before publication
 
 - Replace the labelled screenshot placeholders with approved Gale Harbour gameplay captures. The studio and game logo SVGs are copies of the originals from the adjacent game's `web/` directory. The chart behind Gale Harbour’s logo is a decorative illustration.
-- Configure and test the provisional mailbox `support@imaginett.dev`, including inbound mail and replies. Confirm it can handle privacy enquiries.
+- Test the support and privacy contact address `imaginett.support@gmail.com`, including inbound mail and replies.
 - Check the privacy draft against the production app, platform backup behaviour, support handling, and all SDKs included at release. Confirm the developer’s legal details, collection and use, retention and deletion, children’s privacy, third-party services, update process and effective date. Publish the approved text, remove its `noindex` tag and add the privacy URL to `sitemap.xml`. The draft route is currently accessible directly.
 - Keep the Google Play status as coming soon until a genuine listing URL is available. Update release copy and add the store link when the listing is ready.
