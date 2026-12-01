@@ -153,8 +153,11 @@ figcaption { color: var(--muted); margin-block-start: .45rem; font-size: .9rem; 
 .reading section { margin-block-start: 2rem; padding-block-start: 1.35rem; border-block-start: 1px solid var(--line); }
 .reading h2 { font-size: clamp(1.28rem, 3vw, 1.65rem); margin-block-end: .65rem; }
 .reading .button { margin-block-start: .85rem; }
-.notice { margin-block-start: 1.5rem; background: var(--panel); border-inline-start: 3px solid var(--mint); padding: .85rem 1rem; }
-.notice strong { color: var(--text); }
+.policy :where(p + p, p + ul, ul + p, address, h1 + p) { margin-block-start: .9rem; }
+.policy ul { color: var(--muted); margin-block-end: 0; padding-inline-start: 1.5rem; }
+.policy address { font-style: normal; }
+.policy a { color: var(--mint); }
+.policy a:hover { color: var(--text); }
 .error-page h1 { margin-block-start: .35rem; }
 
 .site-footer { border-block-start: 1px solid var(--line); border-block-end: 0; }

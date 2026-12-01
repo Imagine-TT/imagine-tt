@@ -9,7 +9,7 @@ A static website for the independent mobile game studio Imagine TT. The producti
 | `index.html` | Studio homepage and featured games |
 | `games/index.html` | Games catalogue |
 | `games/gale-harbour/index.html` | Gale Harbour promotional page and gallery |
-| `games/gale-harbour/privacy/index.html` | Privacy policy draft |
+| `games/gale-harbour/privacy/index.html` | Gale Harbour privacy policy |
 | `support/index.html` | Player support and bug reporting |
 | `404.html` | GitHub Pages error document |
 | `assets/css/site.css` and `assets/js/site.js` | Shared styles, mobile navigation and footer year |
@@ -42,5 +42,5 @@ Visit `http://127.0.0.1:8000/`. The regular pages use relative links and work at
 ## Before publication
 
 - Test the support and privacy contact address `imaginett.support@gmail.com`, including inbound mail and replies.
-- Check the privacy draft against the production app, platform backup behaviour, support handling, and all SDKs included at release. Confirm the developer’s legal details, collection and use, retention and deletion, children’s privacy, third-party services, update process and effective date. Publish the approved text, remove its `noindex` tag and add the privacy URL to `sitemap.xml`. The draft route is currently accessible directly.
+- Keep the privacy policy in sync with the production app, platform backup behaviour, support handling and release SDKs. Update the displayed date and sitemap entry whenever the policy changes.
 - Keep the Google Play status as coming soon until a genuine listing URL is available. Update release copy and add the store link when the listing is ready.
