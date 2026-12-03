@@ -1,6 +1,6 @@
 # Imagine TT
 
-A static website for the independent mobile game studio Imagine TT. The production URL is `https://marioman1980.github.io/imagine-tt/`. The site uses plain HTML, CSS and JavaScript and serves its assets locally.
+A static website for the independent mobile game studio Imagine TT. The production URL is `https://imagine-tt.github.io/imagine-tt/`. The site uses plain HTML, CSS and JavaScript and serves its assets locally.
 
 ## Project structure
 
@@ -30,7 +30,7 @@ Visit `http://127.0.0.1:8000/`. The regular pages use relative links and work at
 
 1. Add these files to the root of the publishing branch in the `marioman1980/imagine-tt` repository. In **Settings → Pages**, select **Deploy from a branch**, then the branch and **/ (root)**. [Configuring the publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 2. Leave **Custom domain** blank for the default GitHub Pages URL. If a custom domain was previously configured in the repository settings, remove it there.
-3. Once GitHub completes the deployment, open `https://marioman1980.github.io/imagine-tt/` and check the page routes. Request an unknown nested URL under `/imagine-tt/` to verify the custom error page and HTTP 404 status. Submit `https://marioman1980.github.io/imagine-tt/sitemap.xml` directly to search engines if needed, since crawler discovery of `robots.txt` starts at the host root.
+3. Once GitHub completes the deployment, open `https://imagine-tt.github.io/imagine-tt/` and check the page routes. Request an unknown nested URL under `/imagine-tt/` to verify the custom error page and HTTP 404 status. Submit `https://imagine-tt.github.io/imagine-tt/sitemap.xml` directly to search engines if needed, since crawler discovery of `robots.txt` starts at the host root.
 
 ## Add a game
 

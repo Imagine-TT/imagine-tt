@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://marioman1980.github.io/imagine-tt/sitemap.xml
+Sitemap: https://imagine-tt.github.io/imagine-tt/sitemap.xml
